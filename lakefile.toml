@@ -1,0 +1,27 @@
+name = "telegram"
+version = "0.1.0"
+description = "Telegram Bot API for Lean 4"
+defaultTargets = ["Telegram"]
+
+[[lean_lib]]
+name = "Telegram"
+
+[[lean_exe]]
+name = "echobot"
+root = "Examples.EchoBot"
+
+[[lean_exe]]
+name = "keyboardbot"
+root = "Examples.InlineKeyboard"
+
+[[lean_exe]]
+name = "conversationbot"
+root = "Examples.ConversationBot"
+
+[[lean_exe]]
+name = "rawbot"
+root = "Examples.RawBot"
+
+[[lean_exe]]
+name = "tests"
+root = "Tests.Main"
